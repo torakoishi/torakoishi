@@ -1,6 +1,6 @@
 <!--header-->
 <div align="center">
-  <img src="https://github.com/torakoishi/rubens/blob/main/2026_12_03_0w4_Kleki.png" width="60%">
+  <img src="https://github.com/torakoishi/torakoishi/blob/main/2026_12_03_0w4_Kleki.png" width="60%">
 </div>
 
 <!-- title -->
@@ -10,7 +10,7 @@
 
 <!-- banner -->
 <div align="center">
-  <img src="https://github.com/torakoishi/rubens/blob/main/state_of_mind%20compressed.png" width="100%" alt="banner"/>
+  <img src="https://github.com/torakoishi/torakoishi/blob/main/state_of_mind%20compressed.png" width="100%" alt="banner"/>
 </div>
 
 <!-- about me -->
@@ -18,12 +18,12 @@
   　
   ╋━　𓈒　ⓡ<ins>u</ins>ben <em>!</em>　˚　愛　 ྀ　1<strong>5</strong> <em>y.o</em>　(^_^)　ᛝ
 
-  <img src="https://github.com/torakoishi/rubens/blob/main/2026_12_03_0vd_Kleki.png" width="2.4%">　　spiderman 20<strong>99<strong> `lover`　　♡
+  <img src="https://github.com/torakoishi/torakoishi/blob/main/2026_12_03_0vd_Kleki.png" width="2.4%">　　spiderman 20<strong>99<strong> `lover`　　♡
 
 ᨳଓ　꒰　<strong>http://2099.carrd.co</strong>　𓈒
 
 <!-- footer -->
 <div align="center">
-  <img src="https://github.com/torakoishi/rubens/blob/main/2026_12_03_0w6_Kleki.png" width="60%">
+  <img src="https://github.com/torakoishi/torakoishi/blob/main/2026_12_03_0w6_Kleki.png" width="60%">
 </div>
 
