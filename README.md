@@ -16,7 +16,7 @@
 <!-- about me -->
 <div align="center">
   　
-  ╋━　𓈒　ⓡ<ins>u</ins>ben <em>!</em>　˚　愛　 ྀ　1<strong>5</strong> <em>y.o</em>　(^_^)　ᛝ
+  ╋━　𓈒　ⓡ<ins>u</ins>ben <em>!</em>　˚　愛　 ྀ　1<strong>6</strong> <em>y.o</em>　(^_^)　ᛝ
 
   <img src="https://github.com/torakoishi/torakoishi/blob/main/2026_12_03_0vd_Kleki.png" width="2.4%">　　spiderman 20<strong>99<strong> `lover`　　♡
 
