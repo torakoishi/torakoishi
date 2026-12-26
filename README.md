@@ -20,7 +20,7 @@
 
   <img src="https://github.com/torakoishi/torakoishi/blob/main/2026_12_03_0vd_Kleki.png" width="2.4%">　　spiderman 20<strong>99<strong> `lover`　　♡
 
-ᨳଓ　꒰　<strong>http://2099.carrd.co</strong>　𓈒
+ᨳଓ　꒰　<strong>http://2099.carrd.co</strong>　𓈒　<strong>https://2o99.atabook.org</strong> ꒱
 
 <!-- footer -->
 <div align="center">
